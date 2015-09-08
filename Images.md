@@ -1,0 +1,1 @@
+![Tempescope on Bookshelf](https://raw.github.com/kenkawakenkenke/tempescope/gh-pages/images/hardware/tempescope_on_bookshelf_small.png)
